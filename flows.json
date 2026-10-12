@@ -1548,7 +1548,7 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 270,
+        "x": 250,
         "y": 1160,
         "wires": [
             [
@@ -1581,7 +1581,7 @@
         "checkall": "true",
         "repair": false,
         "outputs": 3,
-        "x": 390,
+        "x": 370,
         "y": 1160,
         "wires": [
             [
@@ -1610,8 +1610,8 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 740,
-        "y": 1040,
+        "x": 820,
+        "y": 1140,
         "wires": []
     },
     {
@@ -1626,8 +1626,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 570,
-        "y": 1100,
+        "x": 670,
+        "y": 1220,
         "wires": [
             [
                 "5f47dfcbb6c4f4ff",
@@ -1648,7 +1648,7 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 570,
+        "x": 670,
         "y": 1280,
         "wires": []
     },
@@ -1739,8 +1739,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 3,
-        "x": 730,
-        "y": 1160,
+        "x": 810,
+        "y": 1220,
         "wires": [
             [
                 "779d0d7c615dc92b",
@@ -1779,8 +1779,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 960,
-        "y": 1060,
+        "x": 1120,
+        "y": 1120,
         "wires": [
             [
                 "01b0874bb51dd445"
@@ -1813,13 +1813,14 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 930,
-        "y": 1100,
+        "x": 1090,
+        "y": 1160,
         "wires": [
             [
                 "985575374b7203b9",
                 "05814746cc5df126",
-                "f231abf29a762452"
+                "f231abf29a762452",
+                "f22f468987055a7d"
             ]
         ]
     },
@@ -1849,8 +1850,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 960,
-        "y": 1220,
+        "x": 1120,
+        "y": 1280,
         "wires": [
             [
                 "01b0874bb51dd445"
@@ -1883,13 +1884,14 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 930,
-        "y": 1260,
+        "x": 1090,
+        "y": 1320,
         "wires": [
             [
                 "985575374b7203b9",
                 "05814746cc5df126",
-                "f231abf29a762452"
+                "f231abf29a762452",
+                "db1c61a849c40ca4"
             ]
         ]
     },
@@ -2576,8 +2578,8 @@
         "height": "3",
         "className": "",
         "interpolation": "linear",
-        "x": 1970,
-        "y": 1300,
+        "x": 1630,
+        "y": 1220,
         "wires": [
             []
         ]
@@ -2657,8 +2659,8 @@
         "width": "3",
         "height": "6",
         "className": "",
-        "x": 1730,
-        "y": 1140,
+        "x": 1450,
+        "y": 1120,
         "wires": [
             []
         ]
@@ -2968,6 +2970,7 @@
         "id": "667f394ce518b8ba",
         "type": "inject",
         "z": "f8aa3235cf2ec5d8",
+        "d": true,
         "name": "",
         "props": [
             {
@@ -3218,53 +3221,6 @@
         ]
     },
     {
-        "id": "64fc114dd4fee87e",
-        "type": "ui-button",
-        "z": "f8aa3235cf2ec5d8",
-        "group": "24cb15692531f81d",
-        "name": "",
-        "label": "OFF",
-        "order": 1,
-        "width": "1",
-        "height": "1",
-        "tooltip": "",
-        "color": "",
-        "bgcolor": "",
-        "className": "",
-        "icon": "",
-        "payload": "",
-        "payloadType": "str",
-        "topic": "topic",
-        "topicType": "msg",
-        "x": 130,
-        "y": 2060,
-        "wires": [
-            [
-                "c0a2085271535236"
-            ]
-        ]
-    },
-    {
-        "id": "c0a2085271535236",
-        "type": "exec",
-        "z": "f8aa3235cf2ec5d8",
-        "command": "sudo nmcli connection down 4G",
-        "addpay": "",
-        "append": "",
-        "useSpawn": "false",
-        "timer": "",
-        "winHide": false,
-        "oldrc": false,
-        "name": "",
-        "x": 430,
-        "y": 2060,
-        "wires": [
-            [],
-            [],
-            []
-        ]
-    },
-    {
         "id": "44bc90b9f59ca48d",
         "type": "inject",
         "z": "f8aa3235cf2ec5d8",
@@ -3289,58 +3245,9 @@
         "y": 2280,
         "wires": [
             [
-                "8b577b52f92292fb",
-                "f7fa1f90ac7dc8dc",
                 "ff9a232bf595f192",
                 "38a3057ab1638348"
             ]
-        ]
-    },
-    {
-        "id": "a4340be89d4fc662",
-        "type": "ui-button",
-        "z": "f8aa3235cf2ec5d8",
-        "group": "24cb15692531f81d",
-        "name": "",
-        "label": "ON",
-        "order": 2,
-        "width": "1",
-        "height": "1",
-        "tooltip": "",
-        "color": "",
-        "bgcolor": "",
-        "className": "",
-        "icon": "",
-        "payload": "",
-        "payloadType": "str",
-        "topic": "topic",
-        "topicType": "msg",
-        "x": 130,
-        "y": 2140,
-        "wires": [
-            [
-                "b6fbbc7f910721ed"
-            ]
-        ]
-    },
-    {
-        "id": "b6fbbc7f910721ed",
-        "type": "exec",
-        "z": "f8aa3235cf2ec5d8",
-        "command": "sudo nmcli connection up 4G",
-        "addpay": "",
-        "append": "",
-        "useSpawn": "false",
-        "timer": "",
-        "winHide": false,
-        "oldrc": false,
-        "name": "",
-        "x": 430,
-        "y": 2140,
-        "wires": [
-            [],
-            [],
-            []
         ]
     },
     {
@@ -3632,7 +3539,7 @@
         "roundValues": "no",
         "outputs": 1,
         "x": 200,
-        "y": 2500,
+        "y": 2580,
         "wires": [
             [
                 "cec764c349531eb2",
@@ -3658,7 +3565,7 @@
         "topic": "topic",
         "outputs": 1,
         "x": 470,
-        "y": 2520,
+        "y": 2580,
         "wires": [
             [
                 "84b90e5f9c344fcf"
@@ -3677,7 +3584,7 @@
         "width": 0,
         "height": 0,
         "head": "",
-        "format": "<template>\n    <Teleport v-if=\"mounted\" to=\"#app-bar-actions\">\n        <v-icon icon=\"mdi-water\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1.25rem\">{{water_pump_temperature}} ºC</span>\n        &nbsp;&nbsp;\n        <v-icon icon=\"mdi-battery-high\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1.25rem\">{{battery_temperature}} ºC</span>\n        &nbsp;&nbsp;\n        <v-icon icon=\"mdi-raspberry-pi\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1.25rem\">{{cpu_temperature}} ºC</span>        \n        &nbsp;&nbsp;\n        <v-icon v-if=\"is_connected_to_wifi\" icon=\"mdi-wifi\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"is_connected_to_cellular\" icon=\"mdi-signal-cellular-3\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"!is_connected_to_venus\" icon=\"mdi-alert\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"!shelly_plus_uni_status\" icon=\"mdi-lock-off\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"!appletv_status\" icon=\"mdi-television-off\" color=\"#ffffff\"></v-icon>\n        &nbsp;&nbsp;\n    </Teleport>\n</template>\n<script>\n    export default {\n        data() {\n            return {\n                mounted: false,\n                appletv_status: false,\n                shelly_plus_uni_status: false,\n                is_connected_to_wifi: false,\n                is_connected_to_cellular: false,\n                is_connected_to_venus: false,\n                cpu_temperature: \"0.0\",\n                battery_temperature: \"0.0\",\n                water_pump_temperature: \"0.0\"\n            }\n        },\n        mounted() {\n            this.mounted = true\n        },\n        watch: {\n            msg: function() {\n                this.appletv_status = this.msg.payload.appletv_status?.length > 0 ?? false\n                this.shelly_plus_uni_status = this.msg.payload.shelly_plus_uni_status?.length > 0 ?? false\n                this.is_connected_to_cellular = this.msg.payload.cellular_network_name?.length > 0 ?? false\n                this.is_connected_to_wifi = this.msg.payload.wifi_network_name?.length > 0 ?? false\n                this.is_connected_to_venus = this.msg.payload.is_alive ?? false\n                this.cpu_temperature = this.msg.payload.cpu_temperature ?? \"0.0\"\n                this.battery_temperature = this.msg.payload.battery_temperature ?? \"0.0\"\n                this.water_pump_temperature = this.msg.payload.water_pump_temperature ?? \"0.0\"\n            }\n        }\n    }\n</script>",
+        "format": "<template>\n    <Teleport v-if=\"mounted\" to=\"#app-bar-actions\">\n        <v-icon icon=\"mdi-water\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1rem\">{{water_pump_temperature}} ºC</span>\n        &nbsp;&nbsp;\n        <v-icon icon=\"mdi-battery-high\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1rem\">{{battery_temperature}} ºC</span>\n        &nbsp;&nbsp;\n        <v-icon icon=\"mdi-raspberry-pi\" color=\"#ffffff55\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1rem\">{{cpu_temperature}} ºC</span>        \n        &nbsp;&nbsp;\n        <v-icon :icon=\"msg?.payload?.cellular_network_signal_icon\" color=\"#ffffff\"></v-icon>\n        <span color=\"#ffffff\" style=\"font-size: 1rem\">{{cellular_network_connection}}</span>        \n        &nbsp;&nbsp;\n        <v-icon v-if=\"!is_connected_to_venus\" icon=\"mdi-alert\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"!shelly_plus_uni_status\" icon=\"mdi-lock-off\" color=\"#ffffff\"></v-icon>\n        <v-icon v-if=\"!appletv_status\" icon=\"mdi-television-off\" color=\"#ffffff\"></v-icon>\n        &nbsp;&nbsp;\n    </Teleport>\n</template>\n<script>\n    export default {\n        data() {\n            return {\n                mounted: false,\n                appletv_status: false,\n                shelly_plus_uni_status: false,\n                cellular_network_connection: \"\",\n                cellular_network_signal_icon: \"mdi-signal-cellular-outline\",\n                is_connected_to_venus: false,\n                cpu_temperature: \"0.0\",\n                battery_temperature: \"0.0\",\n                water_pump_temperature: \"0.0\"\n            }\n        },\n        mounted() {\n            this.mounted = true\n        },\n        watch: {\n            msg: function() {\n                this.appletv_status = this.msg.payload.appletv_status?.code === 0 ?? false\n                this.shelly_plus_uni_status = this.msg.payload.shelly_plus_uni_status?.code === 0 ?? false\n                this.cellular_network_connection = this.msg.payload.cellular_network_connection ?? \"\"\n                this.cellular_network_signal_icon = this.msg.payload.cellular_network_signal_icon ?? \"mdi-signal-cellular-outline\"\n                this.is_connected_to_venus = this.msg.payload.is_alive ?? false\n                this.cpu_temperature = this.msg.payload.cpu_temperature ?? \"0.0\"\n                this.battery_temperature = this.msg.payload.battery_temperature ?? \"0.0\"\n                this.water_pump_temperature = this.msg.payload.water_pump_temperature ?? \"0.0\"\n            }\n        }\n    }\n</script>",
         "storeOutMessages": true,
         "passthru": true,
         "resendOnRefresh": true,
@@ -3686,28 +3593,6 @@
         "x": 1510,
         "y": 2440,
         "wires": [
-            []
-        ]
-    },
-    {
-        "id": "8b577b52f92292fb",
-        "type": "exec",
-        "z": "f8aa3235cf2ec5d8",
-        "command": "nmcli device show usb0|grep 'GENERAL.CONNECTION'|cut -d : -f 2|xargs echo -n|sed -e 's/-//g'",
-        "addpay": "",
-        "append": "",
-        "useSpawn": "false",
-        "timer": "",
-        "winHide": false,
-        "oldrc": false,
-        "name": "",
-        "x": 640,
-        "y": 2320,
-        "wires": [
-            [
-                "57da5168dfc70ada"
-            ],
-            [],
             []
         ]
     },
@@ -3753,8 +3638,6 @@
         "y": 2360,
         "wires": [
             [
-                "8b577b52f92292fb",
-                "f7fa1f90ac7dc8dc",
                 "ff9a232bf595f192",
                 "38a3057ab1638348"
             ]
@@ -3779,8 +3662,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1140,
-        "y": 2480,
+        "x": 820,
+        "y": 2560,
         "wires": [
             [
                 "f0ba03a41bd4a6cf"
@@ -3791,13 +3674,13 @@
         "id": "57da5168dfc70ada",
         "type": "change",
         "z": "f8aa3235cf2ec5d8",
-        "name": "cellular_network_name",
+        "name": "cellular_network_connection",
         "rules": [
             {
                 "t": "set",
                 "p": "topic",
                 "pt": "msg",
-                "to": "cellular_network_name",
+                "to": "cellular_network_connection",
                 "tot": "str"
             }
         ],
@@ -3806,8 +3689,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1140,
-        "y": 2320,
+        "x": 1060,
+        "y": 2340,
         "wires": [
             [
                 "f0ba03a41bd4a6cf"
@@ -3911,7 +3794,7 @@
         "to": "",
         "reg": false,
         "x": 490,
-        "y": 2460,
+        "y": 2540,
         "wires": [
             [
                 "84b90e5f9c344fcf"
@@ -3984,7 +3867,7 @@
         "targetType": "msg",
         "statusVal": "payload",
         "statusType": "auto",
-        "x": 1090,
+        "x": 1070,
         "y": 2860,
         "wires": []
     },
@@ -4199,7 +4082,7 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 570,
+        "x": 670,
         "y": 1320,
         "wires": []
     },
@@ -4216,7 +4099,7 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 570,
+        "x": 670,
         "y": 1360,
         "wires": []
     },
@@ -4618,7 +4501,7 @@
         "links": [
             "84ce4ebacee923fb"
         ],
-        "x": 1885,
+        "x": 1535,
         "y": 1260,
         "wires": [
             [
@@ -4647,8 +4530,8 @@
         "links": [
             "eb5df2a9ca8827ca"
         ],
-        "x": 1565,
-        "y": 1180,
+        "x": 1295,
+        "y": 1080,
         "wires": [
             [
                 "01b0874bb51dd445"
@@ -4830,59 +4713,10 @@
         ]
     },
     {
-        "id": "f7fa1f90ac7dc8dc",
-        "type": "exec",
-        "z": "f8aa3235cf2ec5d8",
-        "command": "nmcli device show wlan0|grep 'GENERAL.CONNECTION'|cut -d : -f 2|xargs echo -n|sed -e 's/-//g'",
-        "addpay": "",
-        "append": "",
-        "useSpawn": "false",
-        "timer": "",
-        "winHide": false,
-        "oldrc": false,
-        "name": "",
-        "x": 640,
-        "y": 2380,
-        "wires": [
-            [
-                "371cbc4d4fb9aa9d"
-            ],
-            [],
-            []
-        ]
-    },
-    {
-        "id": "371cbc4d4fb9aa9d",
-        "type": "change",
-        "z": "f8aa3235cf2ec5d8",
-        "name": "wifi_network_name",
-        "rules": [
-            {
-                "t": "set",
-                "p": "topic",
-                "pt": "msg",
-                "to": "wifi_network_name",
-                "tot": "str"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 1130,
-        "y": 2380,
-        "wires": [
-            [
-                "f0ba03a41bd4a6cf"
-            ]
-        ]
-    },
-    {
         "id": "ff9a232bf595f192",
         "type": "exec",
         "z": "f8aa3235cf2ec5d8",
-        "command": "iw dev wlan0 station dump|grep 78:42:1c:54:6a:58|xargs echo -n|sed -e 's/-//g'",
+        "command": " ping -c 3 -W 2 192.168.43.3",
         "addpay": "",
         "append": "",
         "useSpawn": "false",
@@ -4890,14 +4724,14 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 580,
+        "x": 420,
         "y": 2260,
         "wires": [
+            [],
+            [],
             [
                 "8694c4bb95fb997d"
-            ],
-            [],
-            []
+            ]
         ]
     },
     {
@@ -4919,8 +4753,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1140,
-        "y": 2260,
+        "x": 1040,
+        "y": 2280,
         "wires": [
             [
                 "f0ba03a41bd4a6cf"
@@ -4931,7 +4765,7 @@
         "id": "38a3057ab1638348",
         "type": "exec",
         "z": "f8aa3235cf2ec5d8",
-        "command": "iw dev wlan0 station dump|grep c8:69:cd:03:64:af|xargs echo -n|sed -e 's/-//g'",
+        "command": " ping -c 3 -W 2 192.168.43.4",
         "addpay": "",
         "append": "",
         "useSpawn": "false",
@@ -4939,14 +4773,14 @@
         "winHide": false,
         "oldrc": false,
         "name": "",
-        "x": 580,
+        "x": 420,
         "y": 2200,
         "wires": [
+            [],
+            [],
             [
                 "28ebcaa84c126681"
-            ],
-            [],
-            []
+            ]
         ]
     },
     {
@@ -4968,8 +4802,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 1120,
-        "y": 2200,
+        "x": 1020,
+        "y": 2220,
         "wires": [
             [
                 "f0ba03a41bd4a6cf"
@@ -5133,6 +4967,485 @@
                 "ae706110288b4fdb"
             ]
         ]
+    },
+    {
+        "id": "22d4f565ce7360a2",
+        "type": "victron-virtual",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "LPG Tank 1",
+        "outputs": 1,
+        "device": "tank",
+        "default_values": false,
+        "acload_nrofphases": 1,
+        "enable_s2support": false,
+        "battery_capacity": 25,
+        "include_battery_temperature": false,
+        "battery_voltage_preset": "24",
+        "battery_voltage_custom": 24,
+        "generator_type": "ac",
+        "generator_nrofphases": 1,
+        "include_engine_hours": false,
+        "include_starter_voltage": false,
+        "include_history_energy": false,
+        "grid_nrofphases": 1,
+        "include_motor_temp": false,
+        "include_controller_temp": false,
+        "include_coolant_temp": false,
+        "include_motor_rpm": true,
+        "include_motor_direction": true,
+        "position": 0,
+        "pvinverter_nrofphases": 1,
+        "switch_1_type": 1,
+        "switch_1_min": 0,
+        "switch_1_max": "",
+        "switch_1_initial": 0,
+        "switch_1_label": "",
+        "switch_1_unit": "",
+        "switch_1_step": 1,
+        "switch_1_customname": "",
+        "switch_1_group": "",
+        "switch_1_include_measurement": false,
+        "switch_1_rgb_color_wheel": false,
+        "switch_1_cct_wheel": false,
+        "switch_1_rgb_white_dimmer": false,
+        "fluid_type": "8",
+        "include_tank_battery": false,
+        "include_tank_temperature": false,
+        "tank_battery_voltage": 3.3,
+        "tank_capacity": "0.028",
+        "temperature_type": 2,
+        "include_humidity": false,
+        "include_pressure": false,
+        "include_temp_battery": false,
+        "temp_battery_voltage": 3.3,
+        "x": 2350,
+        "y": 1160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "758a64e86be699b0",
+        "type": "victron-virtual",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "LPG Tank 2",
+        "outputs": 1,
+        "device": "tank",
+        "default_values": false,
+        "acload_nrofphases": 1,
+        "enable_s2support": false,
+        "battery_capacity": 25,
+        "include_battery_temperature": false,
+        "battery_voltage_preset": "24",
+        "battery_voltage_custom": 24,
+        "generator_type": "ac",
+        "generator_nrofphases": 1,
+        "include_engine_hours": false,
+        "include_starter_voltage": false,
+        "include_history_energy": false,
+        "grid_nrofphases": 1,
+        "include_motor_temp": false,
+        "include_controller_temp": false,
+        "include_coolant_temp": false,
+        "include_motor_rpm": true,
+        "include_motor_direction": true,
+        "position": 0,
+        "pvinverter_nrofphases": 1,
+        "switch_1_type": 1,
+        "switch_1_min": 0,
+        "switch_1_max": "",
+        "switch_1_initial": 0,
+        "switch_1_label": "",
+        "switch_1_unit": "",
+        "switch_1_step": 1,
+        "switch_1_customname": "",
+        "switch_1_group": "",
+        "switch_1_include_measurement": false,
+        "switch_1_rgb_color_wheel": false,
+        "switch_1_cct_wheel": false,
+        "switch_1_rgb_white_dimmer": false,
+        "fluid_type": "8",
+        "include_tank_battery": false,
+        "include_tank_temperature": false,
+        "tank_battery_voltage": 3.3,
+        "tank_capacity": "0.028",
+        "temperature_type": 2,
+        "include_humidity": false,
+        "include_pressure": false,
+        "include_temp_battery": false,
+        "temp_battery_voltage": 3.3,
+        "x": 2350,
+        "y": 1320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f22f468987055a7d",
+        "type": "change",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"/Level\":$number(payload)}",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 2180,
+        "y": 1160,
+        "wires": [
+            [
+                "22d4f565ce7360a2"
+            ]
+        ]
+    },
+    {
+        "id": "db1c61a849c40ca4",
+        "type": "change",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "{\"/Level\":$number(payload)}",
+                "tot": "jsonata"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 2180,
+        "y": 1320,
+        "wires": [
+            [
+                "758a64e86be699b0"
+            ]
+        ]
+    },
+    {
+        "id": "f6f0c40f95ecb57d",
+        "type": "mqtt in",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "topic": "router/+/+",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "99f2f06b3ac0711d",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 360,
+        "y": 3620,
+        "wires": [
+            [
+                "7996f9c164bf1621"
+            ]
+        ]
+    },
+    {
+        "id": "04f21ac07e3d9664",
+        "type": "mqtt out",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "topic": "router/get",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "99f2f06b3ac0711d",
+        "x": 400,
+        "y": 3560,
+        "wires": []
+    },
+    {
+        "id": "a8b4eda825cab12d",
+        "type": "inject",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "connection",
+        "payloadType": "str",
+        "x": 150,
+        "y": 3520,
+        "wires": [
+            [
+                "04f21ac07e3d9664"
+            ]
+        ]
+    },
+    {
+        "id": "7996f9c164bf1621",
+        "type": "debug",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "signal",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 590,
+        "y": 3620,
+        "wires": []
+    },
+    {
+        "id": "8030ed46e83f1008",
+        "type": "inject",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "network",
+        "payloadType": "str",
+        "x": 140,
+        "y": 3480,
+        "wires": [
+            [
+                "04f21ac07e3d9664"
+            ]
+        ]
+    },
+    {
+        "id": "9213688478e3021d",
+        "type": "inject",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "operator",
+        "payloadType": "str",
+        "x": 140,
+        "y": 3560,
+        "wires": [
+            [
+                "04f21ac07e3d9664"
+            ]
+        ]
+    },
+    {
+        "id": "44b732f75b2cfe98",
+        "type": "inject",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "signal",
+        "payloadType": "str",
+        "x": 130,
+        "y": 3440,
+        "wires": [
+            [
+                "04f21ac07e3d9664"
+            ]
+        ]
+    },
+    {
+        "id": "507d5704d48feba4",
+        "type": "mqtt in",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "topic": "router/+/connection",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "99f2f06b3ac0711d",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 390,
+        "y": 2340,
+        "wires": [
+            [
+                "57da5168dfc70ada",
+                "a2a08c6f681866b0"
+            ]
+        ]
+    },
+    {
+        "id": "dfe109bdba853a48",
+        "type": "mqtt in",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "topic": "router/+/signal",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "99f2f06b3ac0711d",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 380,
+        "y": 2420,
+        "wires": [
+            [
+                "7b1fb7359887db03",
+                "b9066264281bb92e"
+            ]
+        ]
+    },
+    {
+        "id": "7b1fb7359887db03",
+        "type": "function",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "cellular_network_signal_icon",
+        "func": "const s = Number(msg.payload);\nif (isNaN(s))     msg.payload = \"mdi-signal-off\";\nelse if (s > -65) msg.payload = \"mdi-signal-cellular-3\";\nelse if (s > -75) msg.payload = \"mdi-signal-cellular-2\";\nelse if (s > -85) msg.payload = \"mdi-signal-cellular-1\";\nelse              msg.payload = \"mdi-signal-cellular-outline\";\nmsg.topic = \"cellular_network_signal_icon\"\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1060,
+        "y": 2420,
+        "wires": [
+            [
+                "f0ba03a41bd4a6cf"
+            ]
+        ]
+    },
+    {
+        "id": "a2a08c6f681866b0",
+        "type": "ui-text",
+        "z": "f8aa3235cf2ec5d8",
+        "group": "24cb15692531f81d",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Connection",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1490,
+        "y": 2180,
+        "wires": []
+    },
+    {
+        "id": "b9066264281bb92e",
+        "type": "ui-text",
+        "z": "f8aa3235cf2ec5d8",
+        "group": "24cb15692531f81d",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Signal",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload & \" dBm\"",
+        "valueType": "jsonata",
+        "x": 1470,
+        "y": 2220,
+        "wires": []
+    },
+    {
+        "id": "6a5f6436f4e20c92",
+        "type": "mqtt in",
+        "z": "f8aa3235cf2ec5d8",
+        "name": "",
+        "topic": "router/+/operator",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "99f2f06b3ac0711d",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 1300,
+        "y": 2140,
+        "wires": [
+            [
+                "bc58ad341e531484"
+            ]
+        ]
+    },
+    {
+        "id": "bc58ad341e531484",
+        "type": "ui-text",
+        "z": "f8aa3235cf2ec5d8",
+        "group": "24cb15692531f81d",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Operator",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1480,
+        "y": 2140,
+        "wires": []
     },
     {
         "id": "3ca7dc0ea32d71de",
