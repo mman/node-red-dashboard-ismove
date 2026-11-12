@@ -16,17 +16,48 @@
         "env": []
     },
     {
+        "id": "849d73895d1099df",
+        "type": "tab",
+        "label": "Truma",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "1fdeed928c52a070",
+        "type": "tab",
+        "label": "Truma Victron UI",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "149675988c9c0d2f",
+        "type": "tab",
+        "label": "Truma HomeKit UI",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "718f5fabaac10b79",
         "type": "ui-base",
         "name": "Dashboard",
         "path": "/dashboard",
+        "appIcon": "",
         "includeClientData": true,
         "acceptsClientConfig": [
             "ui-notification",
             "ui-control"
         ],
         "showPathInSidebar": false,
-        "navigationStyle": "default"
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": "5",
+        "showDisconnectNotification": true,
+        "allowInstall": true
     },
     {
         "id": "65d08f24e020703e",
@@ -777,6 +808,7 @@
         "id": "29cec00149931088",
         "type": "victron-input-vebus",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.vebus/276",
         "path": "/Mode",
         "serviceObj": {
@@ -797,7 +829,6 @@
         "initial": "",
         "name": "",
         "onlyChanges": true,
-        "outputs": 1,
         "x": 180,
         "y": 100,
         "wires": [
@@ -811,6 +842,7 @@
         "id": "caac6b36d4f9aa63",
         "type": "victron-output-vebus",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 0,
         "service": "com.victronenergy.vebus/276",
         "path": "/Mode",
         "serviceObj": {
@@ -833,7 +865,6 @@
         "initial": "",
         "name": "",
         "onlyChanges": false,
-        "outputs": 0,
         "x": 900,
         "y": 100,
         "wires": []
@@ -867,6 +898,7 @@
         "id": "68cd119202b6afa0",
         "type": "victron-input-vebus",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.vebus/276",
         "path": "/Ac/ActiveIn/CurrentLimit",
         "serviceObj": {
@@ -881,7 +913,6 @@
         "name": "",
         "onlyChanges": true,
         "roundValues": "0",
-        "outputs": 1,
         "x": 220,
         "y": 160,
         "wires": [
@@ -956,6 +987,7 @@
         "id": "f772af2d45f8cbd2",
         "type": "victron-output-vebus",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 0,
         "service": "com.victronenergy.vebus/276",
         "path": "/Ac/ActiveIn/CurrentLimit",
         "serviceObj": {
@@ -970,7 +1002,6 @@
         },
         "name": "",
         "onlyChanges": false,
-        "outputs": 0,
         "x": 940,
         "y": 160,
         "wires": []
@@ -979,6 +1010,7 @@
         "id": "d484eb5024a5ef6b",
         "type": "victron-input-battery",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.battery/278",
         "path": "/TimeToGo",
         "serviceObj": {
@@ -993,7 +1025,6 @@
         "name": "",
         "onlyChanges": true,
         "roundValues": "0",
-        "outputs": 1,
         "x": 160,
         "y": 340,
         "wires": [
@@ -1089,6 +1120,7 @@
         "id": "78a58c77ab3e845f",
         "type": "victron-input-battery",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.battery/278",
         "path": "/Soc",
         "serviceObj": {
@@ -1103,7 +1135,6 @@
         "name": "",
         "onlyChanges": true,
         "roundValues": "0",
-        "outputs": 1,
         "x": 180,
         "y": 580,
         "wires": [
@@ -1117,6 +1148,7 @@
         "id": "135cbdeefb03861f",
         "type": "victron-input-solarcharger",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.solarcharger/279",
         "path": "/Yield/Power",
         "serviceObj": {
@@ -1131,7 +1163,6 @@
         "name": "",
         "onlyChanges": true,
         "roundValues": "0",
-        "outputs": 1,
         "x": 160,
         "y": 700,
         "wires": [
@@ -1435,6 +1466,7 @@
         "id": "ed23a58468ca244c",
         "type": "victron-input-solarcharger",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.solarcharger/279",
         "path": "/History/Daily/0/Yield",
         "serviceObj": {
@@ -1449,7 +1481,6 @@
         "name": "",
         "onlyChanges": true,
         "roundValues": "no",
-        "outputs": 1,
         "x": 170,
         "y": 940,
         "wires": [
@@ -1986,6 +2017,7 @@
         "id": "e0a3f254f8dc5743",
         "type": "victron-input-battery",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.battery/278",
         "path": "/Dc/0/Current",
         "serviceObj": {
@@ -1999,7 +2031,6 @@
         },
         "name": "",
         "onlyChanges": false,
-        "outputs": 1,
         "x": 180,
         "y": 420,
         "wires": [
@@ -2012,6 +2043,7 @@
         "id": "d761c63aeb9d6f21",
         "type": "victron-input-battery",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.battery/278",
         "path": "/ConsumedAmphours",
         "serviceObj": {
@@ -2025,7 +2057,6 @@
         },
         "name": "",
         "onlyChanges": false,
-        "outputs": 1,
         "x": 200,
         "y": 480,
         "wires": [
@@ -2498,6 +2529,7 @@
         "id": "4aba53c8ecc5ba64",
         "type": "victron-output-solarcharger",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 0,
         "service": "com.victronenergy.solarcharger/279",
         "path": "/Mode",
         "serviceObj": {
@@ -2517,7 +2549,6 @@
         "initial": "",
         "name": "",
         "onlyChanges": false,
-        "outputs": 0,
         "x": 330,
         "y": 1580,
         "wires": []
@@ -3517,6 +3548,7 @@
         "id": "2c0e96d8cf637ca3",
         "type": "victron-input-system",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.system/0",
         "path": "/Dc/Battery/State",
         "serviceObj": {
@@ -3537,7 +3569,6 @@
         "name": "",
         "onlyChanges": false,
         "roundValues": "no",
-        "outputs": 1,
         "x": 200,
         "y": 2580,
         "wires": [
@@ -3946,6 +3977,7 @@
         "id": "128facc634b30ebb",
         "type": "victron-input-vebus",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.vebus/276",
         "path": "/Dc/0/Temperature",
         "serviceObj": {
@@ -3961,7 +3993,6 @@
         "name": "",
         "onlyChanges": false,
         "roundValues": "1",
-        "outputs": 1,
         "conditionalMode": false,
         "outputTrue": "",
         "outputFalse": "",
@@ -3994,6 +4025,7 @@
         "id": "054880e8228c6dba",
         "type": "victron-input-temperature",
         "z": "f8aa3235cf2ec5d8",
+        "outputs": 1,
         "service": "com.victronenergy.temperature/24",
         "path": "/Temperature",
         "serviceObj": {
@@ -4009,7 +4041,6 @@
         "name": "",
         "onlyChanges": false,
         "roundValues": "1",
-        "outputs": 1,
         "conditionalMode": false,
         "outputTrue": "",
         "outputFalse": "",
@@ -7090,6 +7121,1053 @@
             [
                 "8df01522a53152ed"
             ]
+        ]
+    },
+    {
+        "id": "9ae06901b2f26574",
+        "type": "truma-inetbox",
+        "z": "849d73895d1099df",
+        "name": "",
+        "port": "/dev/serial0",
+        "baud": 9600,
+        "mode": "active",
+        "confirmActive": true,
+        "persist": false,
+        "defaultTargetTempRoom": 20,
+        "commandTimeoutS": 120,
+        "exclusivity": true,
+        "emitOnChange": true,
+        "minIntervalMs": 1000,
+        "emitFrames": false,
+        "logFrames": false,
+        "captureFile": "",
+        "x": 590,
+        "y": 240,
+        "wires": [
+            [
+                "ae214986ac189b06",
+                "ad947f21495b3b91"
+            ],
+            [
+                "c4b0704509881875"
+            ],
+            [
+                "e67c8c67e6bb43bc",
+                "ad947f21495b3b91"
+            ]
+        ]
+    },
+    {
+        "id": "ae214986ac189b06",
+        "type": "debug",
+        "z": "849d73895d1099df",
+        "name": "truma state",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 910,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "c4b0704509881875",
+        "type": "debug",
+        "z": "849d73895d1099df",
+        "name": "truma events",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 910,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "e67c8c67e6bb43bc",
+        "type": "debug",
+        "z": "849d73895d1099df",
+        "name": "truma commands",
+        "active": true,
+        "tosidebar": true,
+        "console": true,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 930,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "ad947f21495b3b91",
+        "type": "link out",
+        "z": "849d73895d1099df",
+        "name": "truma: state + commands to UI tabs",
+        "mode": "link",
+        "links": [
+            "f0f2890323637df7",
+            "91aa6aac52503764"
+        ],
+        "x": 930,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "fd858e09570efc0e",
+        "type": "link in",
+        "z": "849d73895d1099df",
+        "name": "truma: commands from UI tabs",
+        "links": [
+            "f965316da966ae18",
+            "829ae17e2c1b1057"
+        ],
+        "x": 290,
+        "y": 240,
+        "wires": [
+            [
+                "9ae06901b2f26574"
+            ]
+        ]
+    },
+    {
+        "id": "e66c6b2711397520",
+        "type": "comment",
+        "z": "1fdeed928c52a070",
+        "name": "State and the command lifecycle arrive from the truma node on the Truma tab through the link in; each adapter answers its own device node and sends commands back through the link out.",
+        "info": "",
+        "x": 260,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "fd2f786c4a055712",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "heating",
+        "role": "heater-mode",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 190,
+        "wires": [
+            [
+                "1b9c56db2833c0ef"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "1b9c56db2833c0ef",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "Heating",
+        "outputs": 3,
+        "switch_1_type": 4,
+        "switch_1_max": "3",
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Off\",\"Eco\",\"High\",\"Boost\"]",
+        "switch_1_customname": "1. Heating",
+        "switch_1_group": "Truma Heating",
+        "switch_1_include_measurement": false,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 190,
+        "wires": [
+            [],
+            [
+                "fd2f786c4a055712"
+            ],
+            [
+                "fd2f786c4a055712"
+            ]
+        ]
+    },
+    {
+        "id": "452e45e7c2a6093e",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "heater setpoint",
+        "role": "heater-setpoint",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 260,
+        "wires": [
+            [
+                "06e6d4c99997ef00"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "06e6d4c99997ef00",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "Heater setpoint",
+        "outputs": 2,
+        "switch_1_type": 3,
+        "switch_1_min": "5",
+        "switch_1_max": "30",
+        "switch_1_initial": 20,
+        "switch_1_label": "",
+        "switch_1_step": 1,
+        "switch_1_customname": "2. Temperature",
+        "switch_1_group": "Truma Heating",
+        "switch_1_include_measurement": true,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 260,
+        "wires": [
+            [],
+            [
+                "452e45e7c2a6093e"
+            ]
+        ]
+    },
+    {
+        "id": "0b65060507524732",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "water level",
+        "role": "water-mode",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 330,
+        "wires": [
+            [
+                "d7da003f41c876fa"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "d7da003f41c876fa",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "Hot water",
+        "outputs": 3,
+        "switch_1_type": 4,
+        "switch_1_max": "3",
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Off\",\"Eco\",\"Hot\",\"Boost\"]",
+        "switch_1_customname": "3. Hot Water",
+        "switch_1_group": "Truma Heating",
+        "switch_1_include_measurement": false,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 330,
+        "wires": [
+            [],
+            [
+                "0b65060507524732"
+            ],
+            [
+                "0b65060507524732"
+            ]
+        ]
+    },
+    {
+        "id": "53e8121f0293944c",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "AC",
+        "role": "ac-mode",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 470,
+        "wires": [
+            [
+                "06f4d8ed754cc374"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "06f4d8ed754cc374",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "AC",
+        "outputs": 3,
+        "switch_1_type": 4,
+        "switch_1_max": "4",
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Off\",\"Vent\",\"Cool\",\"Hot\",\"Auto\"]",
+        "switch_1_customname": "1. Mode",
+        "switch_1_group": "Truma AC",
+        "switch_1_include_measurement": false,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 470,
+        "wires": [
+            [],
+            [
+                "53e8121f0293944c"
+            ],
+            [
+                "53e8121f0293944c"
+            ]
+        ]
+    },
+    {
+        "id": "503f955a7a1eee32",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "AC fan",
+        "role": "ac-fan",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 540,
+        "wires": [
+            [
+                "a9559dd9838ecce7"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "a9559dd9838ecce7",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "AC fan",
+        "outputs": 3,
+        "switch_1_type": 4,
+        "switch_1_max": "4",
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Off\",\"Low\",\"Mid\",\"High\",\"Night\"]",
+        "switch_1_customname": "3. Fan",
+        "switch_1_group": "Truma AC",
+        "switch_1_include_measurement": false,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 540,
+        "wires": [
+            [],
+            [
+                "503f955a7a1eee32"
+            ],
+            [
+                "503f955a7a1eee32"
+            ]
+        ]
+    },
+    {
+        "id": "f3b523367b048fbf",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "AC setpoint",
+        "role": "ac-setpoint",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 610,
+        "wires": [
+            [
+                "4d46493080091379"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "4d46493080091379",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "AC setpoint",
+        "outputs": 2,
+        "switch_1_type": 3,
+        "switch_1_min": "16",
+        "switch_1_max": "30",
+        "switch_1_initial": 25,
+        "switch_1_label": "",
+        "switch_1_step": 1,
+        "switch_1_customname": "2. Temperature",
+        "switch_1_group": "Truma AC",
+        "switch_1_include_measurement": true,
+        "switch_1_show_ui_input": 1,
+        "x": 800,
+        "y": 610,
+        "wires": [
+            [],
+            [
+                "f3b523367b048fbf"
+            ]
+        ]
+    },
+    {
+        "id": "3891b4e5cdb12a00",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "room temperature",
+        "role": "temp-room",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 680,
+        "wires": [
+            [
+                "a91251b183fb8a02"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "a91251b183fb8a02",
+        "type": "victron-virtual",
+        "z": "1fdeed928c52a070",
+        "name": "Truma room",
+        "outputs": 1,
+        "device": "temperature",
+        "default_values": true,
+        "temperature_type": 3,
+        "x": 800,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d4ab172bb0411ada",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "water temperature",
+        "role": "temp-water",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 750,
+        "wires": [
+            [
+                "629293c064940ac3"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "629293c064940ac3",
+        "type": "victron-virtual",
+        "z": "1fdeed928c52a070",
+        "name": "Truma water",
+        "outputs": 1,
+        "device": "temperature",
+        "default_values": true,
+        "temperature_type": 5,
+        "x": 800,
+        "y": 750,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "09c574a7049a63d2",
+        "type": "truma-victron",
+        "z": "1fdeed928c52a070",
+        "name": "air conditioner temperature",
+        "role": "temp-ac",
+        "output": "output_1",
+        "temperaturePath": "Temperature",
+        "defaultTarget": 20,
+        "defaultAcTarget": 25,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 820,
+        "wires": [
+            [
+                "e0530e3b13846e97"
+            ],
+            [
+                "f965316da966ae18"
+            ]
+        ]
+    },
+    {
+        "id": "e0530e3b13846e97",
+        "type": "victron-virtual",
+        "z": "1fdeed928c52a070",
+        "name": "Truma air conditioner",
+        "outputs": 1,
+        "device": "temperature",
+        "default_values": true,
+        "temperature_type": 2,
+        "x": 800,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f0f2890323637df7",
+        "type": "link in",
+        "z": "1fdeed928c52a070",
+        "name": "truma: state + commands",
+        "links": [
+            "ad947f21495b3b91"
+        ],
+        "x": 170,
+        "y": 120,
+        "wires": [
+            [
+                "fd2f786c4a055712",
+                "452e45e7c2a6093e",
+                "0b65060507524732",
+                "53e8121f0293944c",
+                "503f955a7a1eee32",
+                "f3b523367b048fbf",
+                "3891b4e5cdb12a00",
+                "d4ab172bb0411ada",
+                "09c574a7049a63d2"
+            ]
+        ]
+    },
+    {
+        "id": "f965316da966ae18",
+        "type": "link out",
+        "z": "1fdeed928c52a070",
+        "name": "truma: command in",
+        "mode": "link",
+        "links": [
+            "fd858e09570efc0e"
+        ],
+        "x": 1120,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "2336fb1cb032efee",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "",
+        "client": "victron-client-id",
+        "outputs": 2,
+        "switch_1_type": 6,
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Low\",\"Med\",\"High\",\"Boost\"]",
+        "switch_1_customname": "Fan",
+        "switch_1_group": "XXX",
+        "switch_1_include_measurement": false,
+        "switch_1_rgb_color_wheel": false,
+        "switch_1_cct_wheel": false,
+        "switch_1_rgb_white_dimmer": false,
+        "switch_1_show_ui_input": 1,
+        "switch_1_passthrough_mode": "auto_only",
+        "x": 760,
+        "y": 900,
+        "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "efa1cd6a9a503ff1",
+        "type": "comment",
+        "z": "149675988c9c0d2f",
+        "name": "State and the command lifecycle arrive from the truma node on the Truma tab through the link in; each adapter answers its own device node and sends commands back through the link out.",
+        "info": "",
+        "x": 260,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "5409a4ebb0bc2522",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "room thermostat",
+        "role": "room-thermostat",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 120,
+        "wires": [
+            [
+                "9c3ad1354b59b644"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "9c3ad1354b59b644",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma Heating",
+        "serviceName": "Thermostat",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Combi",
+        "serialNo": "truma-room",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":5,\"maxValue\":30,\"minStep\":1}}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 120,
+        "wires": [
+            [
+                "5409a4ebb0bc2522"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "a8fcde19f6b922e3",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "water thermostat",
+        "role": "water-thermostat",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 290,
+        "wires": [
+            [
+                "39f7f9c73d88dcea"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "39f7f9c73d88dcea",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma Hot Water",
+        "serviceName": "Thermostat",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Combi",
+        "serialNo": "truma-water",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":40,\"maxValue\":60,\"minStep\":10}}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 290,
+        "wires": [
+            [
+                "a8fcde19f6b922e3"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "d3c69cfbd4dbba67",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "air conditioner",
+        "role": "ac-thermostat",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 390,
+        "wires": [
+            [
+                "6dfd61a74f87e33f"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "6dfd61a74f87e33f",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma AC",
+        "serviceName": "Thermostat",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Aventa",
+        "serialNo": "truma-ac",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,2]},\"TargetTemperature\":{\"minValue\":16,\"maxValue\":30,\"minStep\":1}}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 390,
+        "wires": [
+            [
+                "d3c69cfbd4dbba67"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "2348ae2fd8d70915",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "room temperature",
+        "role": "sensor-room",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 560,
+        "wires": [
+            [
+                "00a84cd1eef8383d"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "00a84cd1eef8383d",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma Room Temperature",
+        "serviceName": "TemperatureSensor",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Combi",
+        "serialNo": "truma-sensor-room",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"StatusActive\":true,\"StatusFault\":true}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 560,
+        "wires": [
+            [
+                "2348ae2fd8d70915"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "5e70da70820a98d9",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "water temperature",
+        "role": "sensor-water",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 630,
+        "wires": [
+            [
+                "d8d95d9c7bc004ce"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "d8d95d9c7bc004ce",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma Water Temperature",
+        "serviceName": "TemperatureSensor",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Combi",
+        "serialNo": "truma-sensor-water",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"StatusActive\":true,\"StatusFault\":true}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 630,
+        "wires": [
+            [
+                "5e70da70820a98d9"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "73dbec5d09929620",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "air conditioner temperature",
+        "role": "sensor-ac",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 700,
+        "wires": [
+            [
+                "74a7b5dcf065b85a"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "74a7b5dcf065b85a",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": true,
+        "hostType": "0",
+        "bridge": "17ca444f2390bfbd",
+        "accessoryId": "",
+        "parentService": "",
+        "name": "Truma AC Temperature",
+        "serviceName": "TemperatureSensor",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Aventa",
+        "serialNo": "truma-sensor-ac",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"StatusActive\":true,\"StatusFault\":true}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 700,
+        "wires": [
+            [
+                "73dbec5d09929620"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "91aa6aac52503764",
+        "type": "link in",
+        "z": "149675988c9c0d2f",
+        "name": "truma: state + commands",
+        "links": [
+            "ad947f21495b3b91"
+        ],
+        "x": 170,
+        "y": 120,
+        "wires": [
+            [
+                "5409a4ebb0bc2522",
+                "162108aca153d289",
+                "a8fcde19f6b922e3",
+                "d3c69cfbd4dbba67",
+                "264e064f2f697b12",
+                "2348ae2fd8d70915",
+                "5e70da70820a98d9",
+                "73dbec5d09929620"
+            ]
+        ]
+    },
+    {
+        "id": "829ae17e2c1b1057",
+        "type": "link out",
+        "z": "149675988c9c0d2f",
+        "name": "truma: command in",
+        "mode": "link",
+        "links": [
+            "fd858e09570efc0e"
+        ],
+        "x": 1120,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "162108aca153d289",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "heating fan (the level)",
+        "role": "room-fan",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 190,
+        "wires": [
+            [
+                "170ce52b80d14539"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "170ce52b80d14539",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": false,
+        "hostType": "0",
+        "bridge": "",
+        "accessoryId": "",
+        "parentService": "9c3ad1354b59b644",
+        "name": "Truma Heating Fan",
+        "serviceName": "Fanv2",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Aventa",
+        "serialNo": "truma-ac-fan",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"RotationSpeed\":{\"minValue\":0,\"maxValue\":100,\"minStep\":1}}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 190,
+        "wires": [
+            [
+                "162108aca153d289"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "264e064f2f697b12",
+        "type": "truma-homekit",
+        "z": "149675988c9c0d2f",
+        "name": "air conditioner fan",
+        "role": "ac-fan",
+        "defaultTarget": 18,
+        "acceptUnsessioned": false,
+        "revertAfterMs": 240000,
+        "x": 450,
+        "y": 460,
+        "wires": [
+            [
+                "a70a11a14b0c21ff"
+            ],
+            [
+                "829ae17e2c1b1057"
+            ]
+        ]
+    },
+    {
+        "id": "a70a11a14b0c21ff",
+        "type": "homekit-service",
+        "z": "149675988c9c0d2f",
+        "isParent": false,
+        "hostType": "0",
+        "bridge": "",
+        "accessoryId": "",
+        "parentService": "6dfd61a74f87e33f",
+        "name": "Truma AC Fan",
+        "serviceName": "Fanv2",
+        "topic": "",
+        "filter": false,
+        "manufacturer": "Truma",
+        "model": "Aventa",
+        "serialNo": "truma-ac-fan",
+        "firmwareRev": "",
+        "hardwareRev": "",
+        "softwareRev": "",
+        "cameraConfigVideoProcessor": "",
+        "characteristicProperties": "{\"RotationSpeed\":{\"minValue\":0,\"maxValue\":100,\"minStep\":25}}",
+        "waitForSetupMsg": false,
+        "outputs": 2,
+        "x": 800,
+        "y": 460,
+        "wires": [
+            [
+                "264e064f2f697b12"
+            ],
+            []
         ]
     }
 ]
