@@ -6419,7 +6419,7 @@
         "name": "",
         "topic": "ESP_9984D4BA/homekit/set_state",
         "qos": "",
-        "retain": "",
+        "retain": "true",
         "respTopic": "",
         "contentType": "",
         "userProps": "",
@@ -6700,7 +6700,7 @@
         "y": 380,
         "wires": [
             [
-                "4d3e8183349d6296"
+                "10c4200000000006"
             ]
         ]
     },
@@ -8083,7 +8083,7 @@
         "type": "function",
         "z": "2a88d4a90841add0",
         "name": "tap toggles remembered state",
-        "func": "// A tap toggles our own remembered state. Output 1: unlock, output 2: lock (door is checked there).\nlet p = msg.payload;\nif (typeof p === \"string\") { try { p = JSON.parse(p); } catch (e) { return null; } }\nif (!p || p.homekey !== true) return null;\nconst s = flow.get(\"lock_state\");\nif (s == null) return null;                     // unknown after a restart: follow the ESP32 state instead\nflow.set(\"tap_state_pending\", true);            // the ESP32 state that follows belongs to this tap\nreturn s === 1 ? [msg, null] : [null, msg];\n",
+        "func": "// A tap toggles our own remembered state. Output 1: unlock, output 2: lock (door is checked there).\nlet p = msg.payload;\nif (typeof p === \"string\") { try { p = JSON.parse(p); } catch (e) { return null; } }\nif (!p || p.homekey !== true) return null;\nflow.set(\"esp_needs_answer\", true);             // the ESP32 now expects a set_state\nconst s = flow.get(\"lock_state\");\nif (s == null) return null;                     // unknown after a restart: follow the ESP32 state instead\nflow.set(\"tap_state_pending\", true);            // the ESP32 state that follows belongs to this tap\nreturn s === 1 ? [msg, null] : [null, msg];\n",
         "outputs": 2,
         "timeout": 0,
         "noerr": 0,
@@ -8106,7 +8106,7 @@
         "type": "function",
         "z": "2a88d4a90841add0",
         "name": "requests only (4/5)",
-        "func": "// ESP32 state: 4 = unlock requested, 5 = lock requested, 0/1 = echo of our set_state.\nconst s = Number(msg.payload);\nif (s !== 4 && s !== 5) return null;            // echoes never move the lock\nif (flow.get(\"tap_state_pending\")) {            // this request came from a tap, already handled as a toggle\n    flow.set(\"tap_state_pending\", false);\n    return null;\n}\nmsg.payload = s === 5 ? 1 : 0;                  // Home app request\nreturn msg;\n",
+        "func": "// ESP32 state: 4 = unlock requested, 5 = lock requested, 0/1 = echo of our set_state.\nconst s = Number(msg.payload);\nif (s !== 4 && s !== 5) return null;            // echoes never move the lock\nflow.set(\"esp_needs_answer\", true);             // the ESP32 now expects a set_state\nif (flow.get(\"tap_state_pending\")) {            // this request came from a tap, already handled as a toggle\n    flow.set(\"tap_state_pending\", false);\n    return null;\n}\nmsg.payload = s === 5 ? 1 : 0;                  // Home app request\nreturn msg;\n",
         "outputs": 1,
         "timeout": 0,
         "noerr": 0,
@@ -8118,6 +8118,26 @@
         "wires": [
             [
                 "3ff7e0d84ac63b42"
+            ]
+        ]
+    },
+    {
+        "id": "10c4200000000006",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "set_state only if needed",
+        "func": "// Send set_state only if the state changed since the last one, or to answer an ESP32 request.\n// Repeats could arrive late and overwrite a newer state on the ESP32.\nif (msg.payload === flow.get(\"homekit_state\") && !flow.get(\"esp_needs_answer\")) return null;\nflow.set(\"esp_needs_answer\", false);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 2000,
+        "wires": [
+            [
+                "4d3e8183349d6296"
             ]
         ]
     }
