@@ -5666,9 +5666,9 @@
         "wires": [
             [
                 "5011a442e14c971b",
-                "d782ac5debea852c",
-                "322c37971a56c6f0",
-                "7548cfc5c6c3f93e"
+                "10c4200000000001",
+                "7548cfc5c6c3f93e",
+                "10c4100000000001"
             ]
         ]
     },
@@ -5854,7 +5854,8 @@
         "wires": [
             [
                 "6ec0e5599a2f81f5",
-                "8d5a4afaeb03f5ae"
+                "8d5a4afaeb03f5ae",
+                "10c4100000000005"
             ]
         ]
     },
@@ -5890,7 +5891,8 @@
             [
                 "0fcd7ad877a1d3f3",
                 "348ce087e26ee668",
-                "8d5a4afaeb03f5ae"
+                "8d5a4afaeb03f5ae",
+                "10c4100000000005"
             ]
         ]
     },
@@ -5953,7 +5955,8 @@
             [
                 "9978e9fbd7133703",
                 "b3be2bb2402df40c",
-                "72d6757903d5f89f"
+                "72d6757903d5f89f",
+                "10c4200000000003"
             ]
         ]
     },
@@ -5982,7 +5985,8 @@
             [
                 "53583013d4c938c2",
                 "b3be2bb2402df40c",
-                "e592817c4ef07c46"
+                "e592817c4ef07c46",
+                "10c4200000000003"
             ]
         ]
     },
@@ -6331,7 +6335,8 @@
         "y": 700,
         "wires": [
             [
-                "404524ffbe11c3dc"
+                "404524ffbe11c3dc",
+                "ef1dde894ee5564f"
             ],
             [
                 "723229c340cce6c8"
@@ -6385,7 +6390,8 @@
         "wires": [
             [
                 "aac07398ddc50f47",
-                "d04add07343ca7bb"
+                "10c4100000000002",
+                "10c4200000000005"
             ]
         ]
     },
@@ -6595,7 +6601,8 @@
         "wires": [
             [
                 "79ba4b72ccf00ab0",
-                "b3d563490fb8c5b5"
+                "b3d563490fb8c5b5",
+                "10c4200000000002"
             ]
         ]
     },
@@ -6730,7 +6737,8 @@
         "y": 380,
         "wires": [
             [
-                "ab66e19d35bc52b0"
+                "ab66e19d35bc52b0",
+                "10c4100000000004"
             ]
         ]
     },
@@ -6808,6 +6816,7 @@
         "confirmActive": true,
         "persist": false,
         "defaultTargetTempRoom": 20,
+        "defaultTargetTempAc": "25",
         "commandTimeoutS": 120,
         "exclusivity": true,
         "emitOnChange": true,
@@ -6838,7 +6847,7 @@
         "name": "truma state",
         "active": false,
         "tosidebar": true,
-        "console": true,
+        "console": false,
         "tostatus": false,
         "complete": "payload",
         "targetType": "msg",
@@ -6872,7 +6881,7 @@
         "name": "truma commands",
         "active": false,
         "tosidebar": true,
-        "console": true,
+        "console": false,
         "tostatus": false,
         "complete": "true",
         "targetType": "full",
@@ -6907,6 +6916,31 @@
         ],
         "x": 290,
         "y": 240,
+        "wires": [
+            [
+                "9ae06901b2f26574"
+            ]
+        ]
+    },
+    {
+        "id": "df8ecf105b0fc0e5",
+        "type": "inject",
+        "z": "849d73895d1099df",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "86400",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "60",
+        "topic": "",
+        "payload": "{\"clock\":\"now\"}",
+        "payloadType": "json",
+        "x": 380,
+        "y": 180,
         "wires": [
             [
                 "9ae06901b2f26574"
@@ -6951,7 +6985,7 @@
         "z": "1fdeed928c52a070",
         "name": "Heating",
         "outputs": 3,
-        "switch_1_type": 4,
+        "switch_1_type": "4",
         "switch_1_max": "3",
         "switch_1_initial": 0,
         "switch_1_label": "[\"Off\",\"Eco\",\"High\",\"Boost\"]",
@@ -7364,7 +7398,7 @@
         "name": "",
         "client": "victron-client-id",
         "outputs": 2,
-        "switch_1_type": 6,
+        "switch_1_type": "6",
         "switch_1_initial": 0,
         "switch_1_label": "[\"Low\",\"Med\",\"High\",\"Boost\"]",
         "switch_1_customname": "Fan",
@@ -7378,6 +7412,33 @@
         "x": 760,
         "y": 900,
         "wires": [
+            [],
+            []
+        ]
+    },
+    {
+        "id": "252a5c2765973e69",
+        "type": "victron-virtual-switch",
+        "z": "1fdeed928c52a070",
+        "name": "",
+        "client": "victron-client-id",
+        "outputs": 3,
+        "switch_1_type": 4,
+        "switch_1_max": "4",
+        "switch_1_initial": 0,
+        "switch_1_label": "[\"Hello\",\"One\",\"Two\",\"Three\",\"Four\"]",
+        "switch_1_customname": "Fan",
+        "switch_1_group": "XXX",
+        "switch_1_include_measurement": false,
+        "switch_1_rgb_color_wheel": false,
+        "switch_1_cct_wheel": false,
+        "switch_1_rgb_white_dimmer": false,
+        "switch_1_show_ui_input": 1,
+        "switch_1_passthrough_mode": "auto_only",
+        "x": 780,
+        "y": 960,
+        "wires": [
+            [],
             [],
             []
         ]
@@ -7432,7 +7493,7 @@
         "hardwareRev": "",
         "softwareRev": "",
         "cameraConfigVideoProcessor": "",
-        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":5,\"maxValue\":30,\"minStep\":1}}",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1,3]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":5,\"maxValue\":30,\"minStep\":1}}",
         "waitForSetupMsg": false,
         "outputs": 2,
         "x": 800,
@@ -7484,7 +7545,7 @@
         "hardwareRev": "",
         "softwareRev": "",
         "cameraConfigVideoProcessor": "",
-        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":40,\"maxValue\":60,\"minStep\":10}}",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,1,3]},\"CurrentHeatingCoolingState\":{\"validValues\":[0,1]},\"TargetTemperature\":{\"minValue\":40,\"maxValue\":60,\"minStep\":10}}",
         "waitForSetupMsg": false,
         "outputs": 2,
         "x": 800,
@@ -7536,7 +7597,7 @@
         "hardwareRev": "",
         "softwareRev": "",
         "cameraConfigVideoProcessor": "",
-        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,2]},\"TargetTemperature\":{\"minValue\":16,\"maxValue\":30,\"minStep\":1}}",
+        "characteristicProperties": "{\"TargetHeatingCoolingState\":{\"validValues\":[0,2,3]},\"TargetTemperature\":{\"minValue\":16,\"maxValue\":30,\"minStep\":1}}",
         "waitForSetupMsg": false,
         "outputs": 2,
         "x": 800,
@@ -7842,6 +7903,222 @@
                 "264e064f2f697b12"
             ],
             []
+        ]
+    },
+    {
+        "id": "10c4100000000001",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "lock log: Shelly events",
+        "func": "const lk = flow.get(\"lock_state\"), dc = flow.get(\"isDoorClosed\");\nconst mem = \"remembered: lock=\" + (lk == null ? \"unset\" : lk == 1 ? \"locked\" : \"unlocked\") +\n    \", door=\" + (dc === true ? \"closed\" : dc === false ? \"open\" : \"unset\");\nconst p = (msg.payload && msg.payload.params) || {};\nconst lag = typeof p.ts === \"number\" ? \", shelly time \" + new Date(p.ts * 1000).toISOString().slice(11, 23) + \"Z, arrived \" + Math.round(Date.now() - p.ts * 1000) + \" ms later\" : \"\";\nconst kind = msg.payload && msg.payload.method === \"NotifyFullStatus\" ? \" (full status)\" : \"\";\nconst out = [];\nconst v = p[\"voltmeter:100\"];\nif (v) out.push(\"door sensor \" + v.voltage + \" V = \" + (typeof v.voltage !== \"number\" ? \"unknown\" : v.voltage <= 1.5 ? \"CLOSED\" : \"OPEN\"));\nconst s0 = p[\"switch:0\"], s1 = p[\"switch:1\"];\nconst st = s => s.output === true ? \"ON\" : s.output === false ? \"OFF\" : \"update without output\";\nif (s0) out.push(\"relay 0 (lock signal, also first half of unlock) \" + st(s0));\nif (s1) out.push(\"relay 1 (unlock signal) \" + st(s1));\nif (out.length) node.log(\"SHELLY\" + kind + \" \" + out.join(\"; \") + lag + \" | \" + mem);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4100000000002",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "lock log: ESP32 state",
+        "func": "const lk = flow.get(\"lock_state\"), dc = flow.get(\"isDoorClosed\");\nconst mem = \"remembered: lock=\" + (lk == null ? \"unset\" : lk == 1 ? \"locked\" : \"unlocked\") +\n    \", door=\" + (dc === true ? \"closed\" : dc === false ? \"open\" : \"unset\");\nconst s = Number(msg.payload);\nconst name = [\"0 (unlocked)\", \"1 (locked)\", \"2 (jammed)\", \"3 (unknown)\", \"4 (unlock requested)\", \"5 (lock requested)\"][s] || String(msg.payload);\nlet act;\nif (s !== 4 && s !== 5) act = \"IGNORED, not a request\";\nelse if (flow.get(\"tap_state_pending\")) act = \"IGNORED, belongs to the tap\";\nelse if (s === 4) act = \"UNLOCK\";\nelse act = dc === true ? \"LOCK\" : \"LOCK REFUSED, door not known to be closed\";\nnode.log(\"ESP32 state \" + name + (msg.retain ? \" (retained)\" : \"\") + \" -> \" + act + \" | \" + mem);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4100000000006",
+        "type": "mqtt in",
+        "z": "2a88d4a90841add0",
+        "name": "",
+        "topic": "ESP_9984D4BA/homekey/auth",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "99f2f06b3ac0711d",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 270,
+        "y": 1660,
+        "wires": [
+            [
+                "10c4100000000003",
+                "10c4200000000004"
+            ]
+        ]
+    },
+    {
+        "id": "10c4100000000003",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "lock log: ESP32 tap",
+        "func": "const lk = flow.get(\"lock_state\"), dc = flow.get(\"isDoorClosed\");\nconst mem = \"remembered: lock=\" + (lk == null ? \"unset\" : lk == 1 ? \"locked\" : \"unlocked\") +\n    \", door=\" + (dc === true ? \"closed\" : dc === false ? \"open\" : \"unset\");\nlet p = msg.payload;\nif (typeof p === \"string\") { try { p = JSON.parse(p); } catch (e) { p = {}; } }\nconst hk = p && p.homekey === true;\nconst act = !hk ? \"nothing\" : lk == null ? \"state unset, following ESP32 state\" : lk === 1 ? \"UNLOCK\" : dc === true ? \"LOCK\" : \"LOCK REFUSED, door not known to be closed\";\nnode.log(\"ESP32 NFC tap, \" + (hk ? \"home key accepted\" : \"other tag\") + \" -> \" + act + \" | \" + mem);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4100000000004",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "lock log: remembered lock",
+        "func": "const lk = flow.get(\"lock_state\"), dc = flow.get(\"isDoorClosed\");\nconst mem = \"remembered: lock=\" + (lk == null ? \"unset\" : lk == 1 ? \"locked\" : \"unlocked\") +\n    \", door=\" + (dc === true ? \"closed\" : dc === false ? \"open\" : \"unset\");\nnode.log(\"REMEMBERED lock state set, sending set_state \" + msg.payload + \" to ESP32 | \" + mem);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1700,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4100000000005",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "lock log: remembered door",
+        "func": "const lk = flow.get(\"lock_state\"), dc = flow.get(\"isDoorClosed\");\nconst mem = \"remembered: lock=\" + (lk == null ? \"unset\" : lk == 1 ? \"locked\" : \"unlocked\") +\n    \", door=\" + (dc === true ? \"closed\" : dc === false ? \"open\" : \"unset\");\nconst why = String(msg.topic || \"\").startsWith(\"ESP_\") ? \"refused lock request\" : \"Shelly door sensor\";\nnode.log(\"REMEMBERED door state set by \" + why + \" | \" + mem);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4200000000001",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "relay ON only",
+        "func": "// Only relay ON messages count: lock ON = locked, unlock ON = unlocked, last one wins.\n// Output 1: lock, output 2: unlock. OFF messages are ignored.\nconst m = msg.payload || {}, p = m.params || {};\nif (m.method === \"NotifyFullStatus\") {          // Shelly reconnected, says nothing about the lock\n    flow.set(\"skip_lock_on\", false);\n    return null;\n}\nconst on = k => p[k] && p[k].output === true;\nif (on(\"switch:1\")) { flow.set(\"skip_lock_on\", false); return [null, msg]; }\nif (on(\"switch:0\")) {\n    if (flow.get(\"skip_lock_on\")) {             // first half of the unlock we sent ourselves\n        flow.set(\"skip_lock_on\", false);\n        node.log(\"SKIPPED lock ON, it is the first half of our own unlock\");\n        return null;\n    }\n    return [msg, null];\n}\nreturn null;\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1800,
+        "wires": [
+            [
+                "d782ac5debea852c"
+            ],
+            [
+                "322c37971a56c6f0"
+            ]
+        ]
+    },
+    {
+        "id": "10c4200000000002",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "unlock sent",
+        "func": "// We are sending an unlock: the next lock ON is only its first half.\nflow.set(\"skip_lock_on\", true);\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1840,
+        "wires": [
+            [
+                "348ce087e26ee668"
+            ]
+        ]
+    },
+    {
+        "id": "10c4200000000003",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "remember lock state",
+        "func": "const s = msg.payload && msg.payload.LockCurrentState;\nif (s !== 0 && s !== 1) return null;\nif (flow.get(\"lock_state\") !== s) node.log(\"REMEMBERED lock state is now \" + (s ? \"locked\" : \"unlocked\"));\nflow.set(\"lock_state\", s);\nreturn null;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1880,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "10c4200000000004",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "tap toggles remembered state",
+        "func": "// A tap toggles our own remembered state. Output 1: unlock, output 2: lock (door is checked there).\nlet p = msg.payload;\nif (typeof p === \"string\") { try { p = JSON.parse(p); } catch (e) { return null; } }\nif (!p || p.homekey !== true) return null;\nconst s = flow.get(\"lock_state\");\nif (s == null) return null;                     // unknown after a restart: follow the ESP32 state instead\nflow.set(\"tap_state_pending\", true);            // the ESP32 state that follows belongs to this tap\nreturn s === 1 ? [msg, null] : [null, msg];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1920,
+        "wires": [
+            [
+                "8c75a3785158ed6a"
+            ],
+            [
+                "9fcbb2328b63a635"
+            ]
+        ]
+    },
+    {
+        "id": "10c4200000000005",
+        "type": "function",
+        "z": "2a88d4a90841add0",
+        "name": "requests only (4/5)",
+        "func": "// ESP32 state: 4 = unlock requested, 5 = lock requested, 0/1 = echo of our set_state.\nconst s = Number(msg.payload);\nif (s !== 4 && s !== 5) return null;            // echoes never move the lock\nif (flow.get(\"tap_state_pending\")) {            // this request came from a tap, already handled as a toggle\n    flow.set(\"tap_state_pending\", false);\n    return null;\n}\nmsg.payload = s === 5 ? 1 : 0;                  // Home app request\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 1960,
+        "wires": [
+            [
+                "3ff7e0d84ac63b42"
+            ]
         ]
     }
 ]
